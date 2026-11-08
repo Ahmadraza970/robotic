@@ -17,9 +17,10 @@ A modern, immersive **interactive 3D robotic website** designed with a clean dar
 
 ## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS 4
 - Spline 3D
 - Netlify
 
@@ -37,24 +38,28 @@ Check out the live project:
 git clone https://github.com/Ahmadraza970/robotic.git
 ```
 
-### 2. Open the project
+### 2. Install dependencies and start the dev server
 
 ```bash
 cd robotic
+npm install
+npm run dev
 ```
 
-### 3. Run the website
+Then open **http://localhost:3000** in your browser.
 
-Open `index.html` in your browser, or use **Live Server** in VS Code.
+Prefer no build step? Open `standalone.html` directly in a browser for the single-file version.
 
 ## 📁 Project Structure
 
 ```text
 robotic/
-├── index.html
-├── style.css
-├── script.js
-├── assets/
+├── app/                # Next.js app (page, layout, global styles)
+├── components/ui/      # Spline scene and UI components
+├── lib/                # Utilities
+├── public/             # Static assets
+├── standalone.html     # Single-file version, open directly in a browser
+├── package.json
 ├── README.md
 └── LICENSE
 ```
@@ -62,10 +67,6 @@ robotic/
 ## 🎯 Project Purpose
 
 The goal of this project is to explore **modern web design and interactive 3D experiences** by combining a minimal user interface with immersive 3D elements.
-
-## 📸 Preview
-
-![Robotic Website Preview](./preview.png)
 
 ## 📄 License
 
